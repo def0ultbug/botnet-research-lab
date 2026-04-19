@@ -39,7 +39,7 @@ botnet-research-lab/
 ### Running a Script
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/botnet-research-lab.git
+git clone https://github.com/def0ultbug/botnet-research-lab.git
 cd botnet-research-lab
 
 # Run the server first
